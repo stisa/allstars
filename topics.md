@@ -17,6 +17,7 @@
 - [algorithms](#algorithms)
 - [analytics](#analytics)
 - [android](#android)
+- [animation](#animation)
 - [api](#api)
 - [arduino](#arduino)
 - [artificial-intelligence](#artificial-intelligence)
@@ -218,6 +219,7 @@
 - [self-hosted](#self-hosted)
 - [server](#server)
 - [shell](#shell)
+- [skills](#skills)
 - [solidity](#solidity)
 - [spring-boot](#spring-boot)
 - [sql](#sql)
@@ -458,6 +460,17 @@
 - [prahladyeri/curated-lists](https://github.com/prahladyeri/curated-lists) - Curated Lists of various things
 - [raysan5/raylib](https://github.com/raysan5/raylib) - A simple and easy-to-use library to enjoy videogames programming
 - [ChilliWorks/ChilliSource](https://github.com/ChilliWorks/ChilliSource) - An open source, cross-platform game engine designed for indie developers.
+
+## animation 
+
+- [rnd-team-dev/plotoptix](https://github.com/rnd-team-dev/plotoptix) - Data visualisation and ray tracing in Python based on OptiX 9.1 framework.
+- [polygonjs/polygonjs](https://github.com/polygonjs/polygonjs) - node-based WebGL design tool
+- [ErikWDev/nanim](https://github.com/ErikWDev/nanim) - Nanim is an easy-to-use framework to create smooth GPU-accelerated animations that can be previewed live inside a glfw window and, when ready, rendered to videos at an arbitrary resolution and framera
+- [SagarGaniga/computer-graphics](https://github.com/SagarGaniga/computer-graphics) - Beginners Guide to Computer Graphics in C/C++, OpenGL, JavaFX
+- [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) - Python sample codes and textbook for robotics algorithms.
+- [jonobr1/two.js](https://github.com/jonobr1/two.js) - A renderer agnostic two-dimensional drawing api for the web
+- [svgdotjs/svg.js](https://github.com/svgdotjs/svg.js) - The lightweight library for manipulating and animating SVG
+- [aseprite/aseprite](https://github.com/aseprite/aseprite) - Animated sprite editor & pixel art tool (Windows, macOS, Linux)
 
 ## api 
 
@@ -1034,7 +1047,7 @@
 
 ## deep-learning 
 
-- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero
+- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero implementation
 - [camlab-ethz/TensorMesh](https://github.com/camlab-ethz/TensorMesh) - A fast, differentiable, JIT-free, debugging-friendly finite element library for PyTorch.
 - [deepinv/deepinv](https://github.com/deepinv/deepinv) - DeepInverse: a PyTorch library for solving imaging inverse problems using deep learning
 - [patrick-kidger/equinox](https://github.com/patrick-kidger/equinox) - Elegant easy-to-use neural networks + scientific computing in JAX. https://docs.kidger.site/equinox/
@@ -1673,7 +1686,6 @@
 - [oss-apps/split-pro](https://github.com/oss-apps/split-pro) - Open source alternative to Splitwise
 - [photoview/photoview](https://github.com/photoview/photoview) - Photo gallery for self-hosted personal servers
 - [Freika/dawarich](https://github.com/Freika/dawarich) - Your favorite self-hostable alternative to Google Timeline (Google Location History)
-- [LibrePhotos/librephotos](https://github.com/LibrePhotos/librephotos) - A self-hosted open source photo management service.
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
 - [HapticX/happyx](https://github.com/HapticX/happyx) - Macro-oriented asynchronous web-framework written in Nim with ♥
 - [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) - The Microsoft community Windows Package Manager manifest repository
@@ -2058,7 +2070,7 @@
 - [dante-ev/latex-action](https://github.com/dante-ev/latex-action) - :octocat: GitHub Action to compile LaTeX documents
 - [jellespijker/pymech](https://github.com/jellespijker/pymech) - Continuation for this project is stopped. Focus is now on the MechEng modules ( https://github.com/mecheng )  A Python module for mechanical engineers. Project which is mostly based on the books of Ro
 - [Mandarancio/charter](https://github.com/Mandarancio/charter) - DSL and C Library to generate SVG Plot
-- [DrewNF/Write-Thesis-in-Latex](https://github.com/DrewNF/Write-Thesis-in-Latex) - Latex Template to develop a Report for the Final Project (Thesis)
+- [notandreaferri/Write-Thesis-in-Latex](https://github.com/notandreaferri/Write-Thesis-in-Latex) - Latex Template to develop a Report for the Final Project (Thesis)
 - [KaTeX/KaTeX](https://github.com/KaTeX/KaTeX) - Fast math typesetting for the web.
 - [nasa/nasa-latex-docs](https://github.com/nasa/nasa-latex-docs) - An easy and convenient package to create technical LaTeX documents.
 
@@ -2179,7 +2191,7 @@
 
 ## machine-learning 
 
-- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero
+- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero implementation
 - [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) - Vane is an AI-powered answering engine.
 - [DeepTrackAI/DeepTrack2](https://github.com/DeepTrackAI/DeepTrack2) - DeepTrack2 is a modular Python library for generating, manipulating, and analyzing image data pipelines for machine learning and experimental imaging.
 - [alexlenail/NN-SVG](https://github.com/alexlenail/NN-SVG) - Publication-ready NN-architecture schematics.
@@ -2379,7 +2391,7 @@
 
 ## neural-network 
 
-- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero
+- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero implementation
 - [alexlenail/NN-SVG](https://github.com/alexlenail/NN-SVG) - Publication-ready NN-architecture schematics.
 - [kornia/kornia](https://github.com/kornia/kornia) - 🐍 Geometric Computer Vision Library for Spatial AI
 - [zaccharieramzi/fastmri-reproducible-benchmark](https://github.com/zaccharieramzi/fastmri-reproducible-benchmark) - Try several methods for MRI reconstruction on the fastmri dataset. Home to the XPDNet, runner-up of the 2020 fastMRI challenge.
@@ -2426,7 +2438,7 @@
 - [arnetheduck/nim-results](https://github.com/arnetheduck/nim-results) - Friendly value-or-error type
 - [liquidev/rapid](https://github.com/liquidev/rapid) - A game engine optimized for making cool games fast.
 - [juancarlospaco/webgui](https://github.com/juancarlospaco/webgui) - Web Technologies based Crossplatform GUI Framework with Dark theme
-- [EriKWDev/nanim](https://github.com/EriKWDev/nanim) - Nanim is an easy-to-use framework to create smooth GPU-accelerated animations that can be previewed live inside a glfw window and, when ready, rendered to videos at an arbitrary resolution and framera
+- [ErikWDev/nanim](https://github.com/ErikWDev/nanim) - Nanim is an easy-to-use framework to create smooth GPU-accelerated animations that can be previewed live inside a glfw window and, when ready, rendered to videos at an arbitrary resolution and framera
 - [ringabout/awesome-nim](https://github.com/ringabout/awesome-nim) - A curated list of awesome Nim frameworks, libraries, software and resources.
 - [ruivieira/matplotnim](https://github.com/ruivieira/matplotnim) - A Nim wrapper for matplotlib
 - [marcomq/nimview](https://github.com/marcomq/nimview) - A Nim/Webview based helper to create Desktop/Server applications with Nim/C/C++ and HTML/CSS
@@ -2701,6 +2713,8 @@
 
 ## others 
 
+- [descampsa/ardyno](https://github.com/descampsa/ardyno) - Arduino library for dynamixel servos
+- [HobbyComponents/CH340-Drivers](https://github.com/HobbyComponents/CH340-Drivers) - CH340 Drivers for Hobby Components Products
 - [storytold/wordcraft](https://github.com/storytold/wordcraft) - An open-source, clean-room reimplementation of Microsoft Word in pure Rust
 - [CICHR/Laserca-OrcaSlicer_Plugin](https://github.com/CICHR/Laserca-OrcaSlicer_Plugin) - Open-source OrcaSlicer plugin enabling direct laser module control, G-code management, and real-time monitoring.
 - [3MAH/microgen](https://github.com/3MAH/microgen) - Microstructure generation
@@ -3142,7 +3156,7 @@
 - [viesturz/TapChanger-lite](https://github.com/viesturz/TapChanger-lite) - Lightweight toolchanger for Voron 2 with Tap like nozzle probe
 - [unjordy/klipper-repl](https://github.com/unjordy/klipper-repl) - The missing Klipper command line. A CLI G-Code REPL for 3D printers running on Klipper firmware.
 - [AnderBiguri/PhDThesis](https://github.com/AnderBiguri/PhDThesis) - A.Biguri PhD thesis: Iterative Reconstruction and Motion compensation in Computed Tomography on GPUs
-- [facebook/igl](https://github.com/facebook/igl) - Intermediate Graphics Library (IGL) is a cross-platform library that commands the GPU. It provides a single low-level cross-platform interface on top of various graphics APIs (e.g. OpenGL, Metal and V
+- [meta/igl](https://github.com/meta/igl) - Intermediate Graphics Library (IGL) is a cross-platform library that commands the GPU. It provides a single low-level cross-platform interface on top of various graphics APIs (e.g. OpenGL, Metal and V
 - [madaeon01/LumiBee_beta](https://github.com/madaeon01/LumiBee_beta) - 
 - [eigenvivek/DiffDRR](https://github.com/eigenvivek/DiffDRR) - [MICCAI CLIP 2022] Differentiable digitally reconstructed radiographs in PyTorch
 - [tinygrad/tinygrad](https://github.com/tinygrad/tinygrad) - You like pytorch? You like micrograd? You love tinygrad! ❤️
@@ -3324,7 +3338,7 @@
 - [ttddee/Cascade](https://github.com/ttddee/Cascade) - Node-based image editor with GPU-acceleration.
 - [lukechampine/goldilocks](https://github.com/lukechampine/goldilocks) - Find your habitable zone
 - [le-doux/bitsy](https://github.com/le-doux/bitsy) - a little engine for little games, worlds, and stories
-- [EriKWDev/easyess](https://github.com/EriKWDev/easyess) - Easy to use ECS system for nim with macros
+- [ErikWDev/easyess](https://github.com/ErikWDev/easyess) - Easy to use ECS system for nim with macros
 - [transmissions11/solmate](https://github.com/transmissions11/solmate) - Modern, opinionated, and gas optimized building blocks for smart contract development.
 - [bcnmy/mexa](https://github.com/bcnmy/mexa) - Repository contains smart contracts for biconomy's Mexa platform to implement meta transactions and allow dapp users to perform blockchain operations without holding any ether or other crypto currency
 - [opengsn/gsn-with-ethers](https://github.com/opengsn/gsn-with-ethers) - Minimal test to show how to use GSN with ethers
@@ -4349,7 +4363,7 @@
 
 ## python3 
 
-- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero
+- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero implementation
 - [silx-kit/silx](https://github.com/silx-kit/silx) - silx toolkit
 - [masterFoad/NanoSage](https://github.com/masterFoad/NanoSage) - Local LLM Powered Recursive Search & Smart Knowledge Explorer
 - [TomSchimansky/CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) - A modern and customizable python UI-library based on Tkinter
@@ -4366,7 +4380,7 @@
 
 ## pytorch 
 
-- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero
+- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero implementation
 - [camlab-ethz/TensorMesh](https://github.com/camlab-ethz/TensorMesh) - A fast, differentiable, JIT-free, debugging-friendly finite element library for PyTorch.
 - [deepinv/deepinv](https://github.com/deepinv/deepinv) - DeepInverse: a PyTorch library for solving imaging inverse problems using deep learning
 - [spfrommer/torchexplorer](https://github.com/spfrommer/torchexplorer) - Interactively inspect module inputs, outputs, parameters, and gradients.
@@ -4498,7 +4512,7 @@
 
 ## reinforcement-learning 
 
-- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero
+- [werner-duvaud/muzero-general](https://github.com/werner-duvaud/muzero-general) - MuZero implementation
 - [imskr/Flappy-Bird-AI](https://github.com/imskr/Flappy-Bird-AI) - Artificial Intelligence based Flappy Bird Game
 - [d2l-ai/d2l-en](https://github.com/d2l-ai/d2l-en) - Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard, and Cambridge.
 - [Amin-Tgz/awesome-CARLA](https://github.com/Amin-Tgz/awesome-CARLA) - 👉 CARLA resources such as tutorial, blog, code and etc https://github.com/carla-simulator/carla
@@ -4658,6 +4672,11 @@
 ## shell 
 
 - [icyphox/nicy](https://github.com/icyphox/nicy) - :snowflake: a nice and icy zsh and bash prompt in Nim
+
+## skills 
+
+- [google/skills](https://github.com/google/skills) - Agent Skills for Google products and technologies
+- [ruvnet/RuView](https://github.com/ruvnet/RuView) - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 
 ## solidity 
 
